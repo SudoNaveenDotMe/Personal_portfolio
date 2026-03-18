@@ -3,121 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naveen | Software Engineer Portfolio</title>
+    <title>Naveen - Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Poppins:wght@400;500;600;700&family=Urbanist:wght@600&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <header>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#project">Project</a></li>
-                <li><a href="#certificates">Certificates</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+        <nav class="navbar">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Project</a>
+            <a href="#certificates" class="nav-link">Certificates</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#contact" class="nav-link">Contact</a>
         </nav>
     </header>
 
-    <main>
-        <section id="home">
-            <p>Hello,</p>
-            <h1>I'm <span>Naveen</span>, Software Engineer</h1>
-            <img src="hero-image.png" alt="Naveen Profile">
-            <div>
-                <button>Portfolio</button>
-                <button>Hire me</button>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="badge">Hello!</div>
+            <h1 class="hero-title">I’m Naveen,<br>Software Engineer</h1>
+        </div>
+        <div class="hero-image-container">
+            <div class="orange-blob"></div>
+            <img src="assets/hero-image.png" alt="Naveen" class="hero-image">
+        </div>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Portfolio &#8599;</a>
+            <a href="#contact" class="btn btn-outline">Hire me</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-image-container">
+            <div class="image-circle">
+                <img src="brAboutDP.png" alt="About Naveen" onerror="this.src='https://via.placeholder.com/545'">
             </div>
-        </section>
-
-        <hr>
-
-        <section id="about">
-            <img src="about-image.png" alt="Naveen about photo">
-            <h2>About Me</h2>
-            <p></p>
+        </div>
+        <div class="about-content">
+            <h2 class="section-title left-align">About Me</h2>
+            <p class="about-desc">Lorem ipsum dolor sit amet consectetur. Tristique amet sed massa nibh lectus netus in. Aliquet donec morbi convallis pretium. Turpis tempus pharetra</p>
             
             <div class="skills">
-                <div class="skill-item">
-                    <label>UX</label>
-                    <progress value="90" max="100"></progress>
+                <div class="skill">
+                    <div class="skill-info"><span>UX</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div><div class="progress-dot" style="left: 90%;"></div></div>
                 </div>
-                <div class="skill-item">
-                    <label>Website Design</label>
-                    <progress value="85" max="100"></progress>
+                <div class="skill">
+                    <div class="skill-info"><span>Website Design</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div><div class="progress-dot" style="left: 85%;"></div></div>
                 </div>
+                <div class="skill">
+                    <div class="skill-info"><span>App Design</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 95%;"></div><div class="progress-dot" style="left: 95%;"></div></div>
                 </div>
-        </section>
-
-        <section id="education">
-            <h2>My <span>Education / Work Experience</span></h2>
-            <div class="timeline">
-                <div class="education-column">
-                    <article>
-                        <h3>Ananda Central College</h3>
-                        <p>Sep 2011 - July 2018</p>
-                    </article>
-                    </div>
-                
-                <div class="experience-column">
-                    <article>
-                        <h3>Experience Designer</h3>
-                        <p></p>
-                    </article>
-                    </div>
+                <div class="skill">
+                    <div class="skill-info"><span>Graphic Design</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 88%;"></div><div class="progress-dot" style="left: 88%;"></div></div>
+                </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="project">
-            <h2>My Projects</h2>
-            <p></p>
+    <section id="education" class="education">
+        <h2 class="section-title">My Education / Work Experience</h2>
+        <div class="timeline-container">
+            <div class="timeline-column">
+                <div class="timeline-item">
+                    <h3>Ananda Central College</h3>
+                    <p>Sep 2005 - July 2018</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>National Youth Training Center</h3>
+                    <p>Sep 2020 - July 2023</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Institute of Software Engineering</h3>
+                    <p>Sep 2023</p>
+                </div>
+            </div>
             
-            <div class="filters">
-                <button>All</button>
-                <button>UI/UX</button>
-                <button>Web Design</button>
+            <div class="timeline-divider">
+                <div class="dot orange"></div>
+                <div class="line"></div>
+                <div class="dot dark"></div>
+                <div class="line"></div>
+                <div class="dot orange"></div>
+            </div>
+
+            <div class="timeline-column">
+                <div class="timeline-item">
+                    <h3>Experience Designer</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis lacus nunc, posuere in justo vulputate.</p>
                 </div>
-
-            <div class="project-grid">
-                <article>
-                    <img src="project1.jpg" alt="Landing Page Design">
-                    <h3>Affording Page Design</h3>
-                </article>
+                <div class="timeline-item">
+                    <h3>UI/UX Designer</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis lacus nunc...</p>
                 </div>
-        </section>
-
-        <section id="certificates">
-            <h2>Certificates</h2>
-            <div class="certificate-grid">
-                <article>
-                    <img src="cert1.jpg" alt="A/L Certificate">
-                    <h3>A/L Certificate</h3>
-                </article>
+                <div class="timeline-item">
+                    <h3>Lead UX Designer</h3>
+                    <p>Building modern, scalable user interfaces.</p>
                 </div>
-        </section>
+            </div>
+        </div>
+    </section>
 
-        <section id="gallery">
-            <h2>Gallery</h2>
-            <div class="gallery-grid">
-                <img src="photo1.jpg" alt="Gallery Image">
-                <img src="photo2.jpg" alt="Gallery Image">
-                </div>
-        </section>
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-desc">Lorem ipsum dolor sit amet consectetur. Mollis erat duis aliquam mauris est risus lectus.</p>
+        
+        <div class="filter-tabs">
+            <button class="filter-btn">All</button>
+            <button class="filter-btn">UI/UX</button>
+            <button class="filter-btn active-tab">Web Design</button>
+            <button class="filter-btn">App Design</button>
+            <button class="filter-btn">Graphic Design</button>
+        </div>
 
-        <section id="contact">
-            <h2>Lets Develop Together</h2>
-            <p></p>
-            <form>
-                <input type="email" placeholder="Enter your email" required>
-                <button type="submit">Contact Me</button>
-            </form>
-        </section>
-    </main>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-img placeholder"></div>
+                <p class="project-category">Web Design</p>
+                <h3 class="project-name">AirCalling Page Design</h3>
+            </div>
+            <div class="project-card">
+                <div class="project-img placeholder"></div>
+                <p class="project-category">Web Design</p>
+                <h3 class="project-name">Business Page Design</h3>
+            </div>
+            <div class="project-card">
+                <div class="project-img placeholder"></div>
+                <p class="project-category">Web Design</p>
+                <h3 class="project-name">Ecom Web Page Design</h3>
+            </div>
+        </div>
+    </section>
 
-    <footer>
-        </footer>
+    <section id="contact" class="contact">
+        <h2 class="section-title">Let's Develop Together</h2>
+        <p class="section-desc">Lorem ipsum dolor sit amet consectetur. Tristique amet sed massa nibh lectus netus in. Aliquet donec morbi convallis pretium</p>
+        
+        <form class="contact-form">
+            <input type="email" placeholder="Enter Your Email" class="email-input" required>
+            <button type="submit" class="btn btn-primary contact-btn">Contact Me</button>
+        </form>
+    </section>
 
 </body>
 </html>
